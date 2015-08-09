@@ -20,7 +20,7 @@ Welcome to the serial wiki!
 * 6
 * 7
 * 8
-* 0
+* 9
 
 ## Stop bit
 
