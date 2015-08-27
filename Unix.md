@@ -8,7 +8,7 @@
 
 # IOCTL
 
-* applies changes to the file
+* actually applies the changes to the file
 * requires an open file descriptor, a request code number and a pointer to data as parameters
 * request code for applying the changes is `syscall.TCSETS`
   * this sets the current serial port settings
