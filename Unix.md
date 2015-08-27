@@ -3,7 +3,7 @@
 * structure for executing input/output operations
 * change the baud rate:
   * modify `Cflag` attribute
-  * asign the rate to `Ispeed` and `Ospeed` attributes
+  * assign the rate to `Ispeed` and `Ospeed` attributes
 * stopbit, databit and parity are considered by modifying the `Cflag` attribute
 
 # IOCTL
