@@ -11,10 +11,11 @@
 * actually applies the changes to the file
 * requires an open file descriptor, a request code number and a pointer to data as parameters
 * request code for applying the changes is `syscall.TCSETS`
-      * this sets the current serial port settings
+     * this sets the current serial port settings
 * the data arguments is the actual termios structure
-      * it holds all parameter for the serial port communication
+     * it holds all parameter for the serial port communication
 
 * IOCTL can also be used to flush the IO
 * therefore the request code ist `syscall.TCIOFLUSH`
 * data in this case would be 0
+     * this causes the I/O to discard not transmitted and unread data
