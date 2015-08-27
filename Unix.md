@@ -9,7 +9,7 @@
 # IOCTL
 
 * applies changes to the file
-* requires the open file descriptor, a request code and a pointer to data as parameters
+* requires an open file descriptor, a request code number and a pointer to data as parameters
 * request code is `syscall.TCSETS`
   * this sets the current serial port settings
 * the data is the actual termios structure
