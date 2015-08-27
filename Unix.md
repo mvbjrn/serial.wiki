@@ -15,7 +15,7 @@
 * the data arguments is the actual termios structure
      * it holds all parameter for the serial port communication
 
-* IOCTL can also be used to flush the IO
+* `IOCTL` can also be used to flush the IO
 * therefore the request code ist `syscall.TCIOFLUSH`
-* data in this case would be 0
      * this causes the I/O to discard not transmitted and unread data
+* data in this case would be 0
