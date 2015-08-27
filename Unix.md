@@ -10,7 +10,7 @@
 
 * applies changes to the file
 * requires an open file descriptor, a request code number and a pointer to data as parameters
-* request code is `syscall.TCSETS`
+* request code for applying the changes is `syscall.TCSETS`
   * this sets the current serial port settings
 * the data is the actual termios structure
 
