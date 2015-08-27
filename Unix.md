@@ -2,18 +2,18 @@
 
 * structure for executing input/output operations
 * change the baud rate:
-  * modify Cflag attribute
-  * modify Ispeed and Ospeed attributes
-* stopbit, databit and parity are considered by modifying the Cflag attribute
+  * modify `Cflag` attribute
+  * modify `Ispeed` and `Ospeed` attributes
+* stopbit, databit and parity are considered by modifying the `Cflag` attribute
 
 # IOCTL
 
 * applies changes to the file
 * requires the open file descriptor, a request code and a pointer to data as parameters
-* request code is syscall.TCSETS
+* request code is `syscall.TCSETS`
   * this sets the current serial port settings
 * the data is the actual termios structure
 
 * IOCTL can also be used to flush the IO
-* therefore the request code ist syscall.TCIOFLUSH
+* therefore the request code ist `syscall.TCIOFLUSH`
 * data in this case would be 0
