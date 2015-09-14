@@ -1,3 +1,7 @@
+# DCB structure
+
+* [DCB structure](https://msdn.microsoft.com/en-us/library/windows/desktop/aa363214(v=vs.85).aspx) - Defines the control setting for a serial communications device.
+
 # kernel32.dll
 
 * [SetCommState](https://msdn.microsoft.com/en-us/library/windows/desktop/aa363436(v=vs.85).aspx) - Configures a communications device according to the specifications in a device-control block (a DCB structure). The function reinitializes all hardware and control settings, but it does not empty output or input queues.
